@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+tput smcup
+
+python3 ./program.py
+
+tput rmcup

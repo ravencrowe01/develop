@@ -1,0 +1,8 @@
+INITIAL_SETUP = "It appears this is your first time running develop.{newline}Please place the directories you would like to be scanned in the following file:{newline}{tab}{path}"
+PINNED_PROJECTS_HEADER = "Pinned projects{count}:"
+PINNED_PROJECT_LINE = "p{index} - {project}{newline}"
+PROJECTS_HEADER = "Available projects{count}:"
+PROJECT_LINE = "{index} - {project}{newline}"
+MAIN_MENU_PROMPT = "Type a number, p to pin a project, u to unpin a project, or q to quit: "
+PIN_MENU_PROMP = "Please enter the number you would like to pin, or q to quit: "
+UNPIN_MENU_PROMPT = "Type the number of the project you wish to unpin or q to quit: "

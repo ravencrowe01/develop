@@ -1,0 +1,13 @@
+from enum import Flag
+
+class DevelopFileReaderError (Flag):
+    SUCCESS = 0
+    PERMISSION_ERROR = 1
+    FILE_NOT_FOUND_ERROR = 2
+    EMPTY_FILE_ERROR = 4
+    EMPTY_CONTENT_ERROR = 8
+    CONTENT_PARSE_ERROR = 16
+    PINNED_FILE_ERROR = 1 << 28
+    DIRECTORIES_FILE_ERROR = 1 << 29
+    SETTINGS_FILE_ERROR = 1 << 30
+    UNKNOWN = 1 << 31
